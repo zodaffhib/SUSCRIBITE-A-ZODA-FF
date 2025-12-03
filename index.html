@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZODA Panel Profesional Premium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+// Partículas sutiles y elegantes
+for(let i=0; i<25; i++){
+  const p = document.createElement('div');
+  p.className = 'particle';
+  let size = Math.random()*6 + 2;
+  p.style.width = size + 'px';
+  p.style.height = size + 'px';
+  p.style.left = Math.random()*100 + '%';
+  p.style.bottom = '-10px';
+  p.style.setProperty('--rand', Math.random());
+  p.style.animationDuration = (8 + Math.random()*10) + 's';
+  p.style.opacity = (0.03 + Math.random()*0.07);
+  document.body.appendChild(p);
+}
+</script>
+
+<div class="panel">
+  <h1>ZODA YT</h1>
+
+  <button class="btn btn-youtube" onclick="window.location.href='https://youtu.be/aVhSQ6yhZ7E?si=l7BPSx4nkkTzRy-F'">
+    ▶️ YouTube
+  </button>
+
+  <button class="btn btn-tiktok" onclick="window.location.href='https://www.tiktok.com/@zoda_ff?_t=ZM-8z1qRYmNjtu&_r=1'">
+    📱 TikTok
+  </button>
+
+  <div class="footer">Creado por ZODA YT</div>
+</div>
+
+</body>
+</html>
